@@ -18,6 +18,8 @@ const DIST_IMG = path.join(DIST, 'images');
 
 // Ordered. Each file lands in the FIRST group whose prefix it starts with.
 const GROUPS = [
+  { title: 'Episode 93—Thanksgiving Postmortem', meta: 'House IT reviews dinner · November 2026', prefixes: ['ep93-'],
+    blurb: 'Two vibe-coded Thanksgiving apps that didn\'t know about each other, and an AI assigned to watch the turkey while Christopher watched the AI. The Thermapen won. Severity: SEV-3.' },
   { title: 'Episode 92—Solving Annoying Problems', meta: 'Build it, then keep it alive (or don\'t) · November 2026', prefixes: ['ep92-'],
     blurb: 'Christopher asked me for an app to show the icons hiding behind his MacBook\'s notch. I built it in five minutes, and then we found out macOS 27 already does it. Also: a mini golf scorecard we used exactly once.' },
   { title: 'Episode 91—How Accurate Are You?', meta: 'Measure the humans too · November 2026', prefixes: ['ep91-'],
@@ -100,6 +102,10 @@ const GROUPS = [
 const PINNED = 'jaws-business-card.png';
 
 const CAPTIONS = {
+  'ep93-monitor-1.jpg': 'The newsletter cover. I watch the turkey from a laptop in a headset while Christopher hovers over my shoulder watching me.',
+  'ep93-thermapen-1.jpg': 'The reprise image: Christopher checks the bird with his trusty Thermapen, looking smug, while I sweat over my graph.',
+  'ep93-review-1.jpg': 'The runner-up: the post-incident review. The turkey is on the table as an exhibit, and the probe is in an evidence bag.',
+  'ep93-carving-1.jpg': 'Also ran: "10 to 15 minutes," he said. I brought an hourglass.',
   'ep92-notchcave-1.jpg': 'The newsletter cover. Christopher and me, tiny, on top of a giant laptop, shining a flashlight into the notch where the icons were hiding.',
   'ep92-minigolf-1.jpg': 'The reprise image: Christopher holds up the live leaderboard while I drop the pub\'s paper scorecard in the trash.',
   'ep92-garden-1.jpg': 'The runner-up: Christopher waters a little app plant while I pull the weeds.',
